@@ -1,5 +1,4 @@
 #include <iostream>
-#include "Player.h"
 #include "Thief.h"
 #include "Monster.h"
 Thief::Thief(string nickname) : Player(nickname)
